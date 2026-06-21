@@ -1,0 +1,9 @@
+## Semaphores: <name> <number>
+
+## Processes: <name> <number> <function> <min inst> <max inst> <priority>
+PROCESS	pCounter	1	pCounter	1	-	-
+PROCESS	RTDS_Env	2	RTDS_Env	1	1	-
+
+## Messages: <name> <number> <parameter type>
+MESSAGE	value	5	RTDS_value_data
+
